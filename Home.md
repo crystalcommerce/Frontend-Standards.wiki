@@ -4,7 +4,7 @@ These standards and guidelines are mainly for CrystalCommerce front-end client p
 
 ## <a name='general'>General</a>
 
-- **Spaces not Tabs**
+**Spaces not Tabs**
     - Use spaces when coding and not tab characters. Use 4 spaces for a tab.
 
     *Bad*
@@ -364,21 +364,21 @@ These standards and guidelines are mainly for CrystalCommerce front-end client p
     - Avoid 'magic numbers' in CSS. <sup>[Refrence](http://css-tricks.com/magic-numbers-in-css/)</sup>
     - "Magic numbers in CSS refer to values which "work" under some circumstances but are frail and prone to break when those circumstances change. They are usually always related to fonts in some way or another. "
     
-	*Bad*
+    *Bad*
     ```css
-	.site-nav > li:hover .dropdown {
-	  position: absolute;
-	  top: 37px;
-	  left: 0;
-	}
+    .site-nav > li:hover .dropdown {
+      position: absolute;
+      top: 37px;
+      left: 0;
+    }
     ```
-	*Good*
+    *Good*
     ```css
-	.site-nav > li:hover .dropdown {
-	  position: absolute;
-	  top: 100%;
-	  left: 0;
-	}
+    .site-nav > li:hover .dropdown {
+      position: absolute;
+      top: 100%;
+      left: 0;
+    }
     ```
 
 - **Units**: 
@@ -411,7 +411,7 @@ These standards and guidelines are mainly for CrystalCommerce front-end client p
         width: 10%;
     }
     ```
-	*Bad*
+    *Bad*
     ```css
     .my-div {
         font-size: 16px;
