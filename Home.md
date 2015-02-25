@@ -2,7 +2,7 @@
 
 These standards and guidelines are mainly for CrystalCommerce front-end client projects and frameworks.
 
-### <a name='general'>General</a>
+## <a name='general'>General</a>
 
 - **Spaces not Tabs**
     - Use spaces when coding and not tab characters. Use 4 spaces for a tab.
