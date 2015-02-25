@@ -5,25 +5,26 @@ These standards and guidelines are mainly for CrystalCommerce front-end client p
 ## <a name='general'>General</a>
 
 **Spaces not Tabs**
-    - Use spaces when coding and not tab characters. Use 4 spaces for a tab.
 
-    *Bad*
-    ```html
-    <div class="container">
-      <p>This is my text</p>
-    </div>
-    ```
+- Use spaces when coding and not tab characters. Use 4 spaces for a tab.
 
-    *Good*
-    ```html
-    <div class="container">
-        <p>This is my text</p>
-    </div>
-    ```
-    
-    - In Sublime Text you can see tabs vs spaces if you highlight the code area
-  
-    ![Imgur](http://i.imgur.com/w78CPQb.png)
+*Bad*
+```html
+<div class="container">
+  <p>This is my text</p>
+</div>
+```
+
+*Good*
+```html
+<div class="container">
+    <p>This is my text</p>
+</div>
+```
+
+- In Sublime Text you can see tabs vs spaces if you highlight the code area
+
+![Imgur](http://i.imgur.com/w78CPQb.png)
 
 - **Attribution**
     - Edit [humans.txt](https://github.com/crystalcommerce/Heisenberg/blob/master/humans.txt) to include the designer, dev and client names for the project. [Read about the robots.txt initiative.](http://humanstxt.org/)
