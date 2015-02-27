@@ -821,12 +821,17 @@ $('#header').find('.active').on('click', function(){
 #### <a name=''>Hidden Content</a>
 - Hidden content such as tabs, carousels and sliders that hide and show content based on user interaction should be limited on how much content is hidden.
 - This especially applys to image content such as banner sliders and product image carousels.
+- Hidden content that uses 
 
 *Bad*
-- A product carousel that shows 4 products at a time but has 40 total products to slide through.
+- A product carousel that shows **4 products** at a time but has **40 total products** to slide through.
+    - This means **all 40 product images** are loading on the page while only 4 are actually visible
 
 *Better*
-- A product carousel that shows 4 products at a time and only has 16 total products to slide through.
+- A product carousel that shows **4 products** at a time and only has **16 total** products to slide through.
+
+*Best*
+- A product carousel that shows **4 products** at a time and uses lazy load to dynamicly load in more products when needed
 
 **
 
@@ -864,6 +869,8 @@ $('#header').find('.active').on('click', function(){
 
 #### <a name='perftesting'>Performance Testing</a>
 - You can testing a sites load time, # of requests, and page size all in Google Chrome with [developer tools](https://developer.chrome.com/devtools/docs/network) that are built into Chrome.
+
+![network tab](https://developer.chrome.com/devtools/docs/network-files/network-overview.png)
 
 ## <a name='seo'>SEO & Data</a>
 
