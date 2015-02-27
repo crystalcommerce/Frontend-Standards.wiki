@@ -32,124 +32,124 @@ These are the standards used for front-end development projects as well as desig
     - *Note: this needs to be updated*
     - Edit [humans.txt](https://github.com/crystalcommerce/Heisenberg/blob/master/humans.txt) to include the designer, dev and client names for the project. [Read about the robots.txt initiative.](http://humanstxt.org/)
 
-### <a name='html'>HTML & Liquid</a>
+## <a name='html'>HTML & Liquid</a>
 
-- **HTML5 Doctype**
-    - Use the HTML 5 doctype at the top of your website
+#### <a name=''>HTML5 Doctype</a>
+- Use the HTML 5 doctype at the top of your website
 
-    *Bad*
-    ```html
-    <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
-    "http://w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-    ```
+*Bad*
+```html
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+```
 
-    *Good*
-    ```html
-    <!DOCTYPE html>
-    ```
+*Good*
+```html
+<!DOCTYPE html>
+```
 
-- **HTML5 Markup**
-    - Use HTML5 markup syntax
+#### <a name=''>HTML5 Markup</a>
+- Use HTML5 markup syntax
 
-    *Bad*
-    ```html
-    <div class="header"><!-- old way to do headers --></div>
-    ```
+*Bad*
+```html
+<div class="header"><!-- old way to do headers --></div>
+```
 
-    *Good*
-    ```html
-    <header><!-- my header --></header>
-    ```
+*Good*
+```html
+<header><!-- my header --></header>
+```
 
-- **Tables**
-    - Tables should NOT be used for layout design. Use CSS.
+#### <a name=''>Tables</a>
+- Tables should NOT be used for layout design. Use CSS.
 
-    *Bad*
-    ```html
-    <tr class="nav">
-        <td>Nav item 1</td>
-        <td>Nav item 2</td>
-        <td>Nav item 3</td>
-    </tr>
-    ```
+*Bad*
+```html
+<tr class="nav">
+    <td>Nav item 1</td>
+    <td>Nav item 2</td>
+    <td>Nav item 3</td>
+</tr>
+```
 
-    *Good*
-    ```html
-    <nav>
-        <ul>
-            <li>Nav item 1</li>
-            <li>Nav item 2</li>
-            <li>Nav item 3</li>
-        </ul>
-    </nav>
-    ```
+*Good*
+```html
+<nav>
+    <ul>
+        <li>Nav item 1</li>
+        <li>Nav item 2</li>
+        <li>Nav item 3</li>
+    </ul>
+</nav>
+```
 
-    ```css
-    nav li {
-        float: left;
-        list-style: none;
-    }
-    ```
+```css
+nav li {
+    float: left;
+    list-style: none;
+}
+```
 
-- **Naming Conventions**
-    - Use object-oriented class names to build scalable and modular markup. Use hyphen syntax sparingly. [You can read more about OOCSS at Smashing Magazine.](http://www.smashingmagazine.com/2011/12/12/an-introduction-to-object-oriented-css-oocss/)
+#### <a name=''>Naming Conventions</a>
+- Use object-oriented class names to build scalable and modular markup. Use hyphen syntax sparingly. [You can read more about OOCSS at Smashing Magazine.](http://www.smashingmagazine.com/2011/12/12/an-introduction-to-object-oriented-css-oocss/)
 
-    *Bad*
-    ```html
-    <div class="homePageProductContainer"></div>
+*Bad*
+```html
+<div class="homePageProductContainer"></div>
 
-    <button class="checkout-button"></div>
-    <button class="signup-button"></div>
-    ```
+<button class="checkout-button"></div>
+<button class="signup-button"></div>
+```
 
-    ```css
-    .homePageProductContainer {
-        color: tomato;
-        padding: 1rem;
-    }
+```css
+.homePageProductContainer {
+    color: tomato;
+    padding: 1rem;
+}
 
-    .checkout-button {
-        border-radius: 5px;
-        color: tomato;
-        padding: 1rem;
-    }
+.checkout-button {
+    border-radius: 5px;
+    color: tomato;
+    padding: 1rem;
+}
 
-    .signup-button {
-        border-radius: 5px;
-        color: magenta;
-        padding: 1rem;
-    }
-    ```
+.signup-button {
+    border-radius: 5px;
+    color: magenta;
+    padding: 1rem;
+}
+```
 
-    *Good*
-    ```html
-    <div class="product-container home"></div>
+*Good*
+```html
+<div class="product-container home"></div>
 
-    <button class="button checkout"></div>
-    <button class="button signup"></div>
-    ```
+<button class="button checkout"></div>
+<button class="button signup"></div>
+```
 
-    ```css
-    .product-container.home {
-        color: tomato;
-        padding: 1rem;
-    }
+```css
+.product-container.home {
+    color: tomato;
+    padding: 1rem;
+}
 
-    .button {
-        border-radius: 5px;
-        padding: 1rem;
-    }
+.button {
+    border-radius: 5px;
+    padding: 1rem;
+}
 
-    .button.checkout {
-        color: tomato;
-    }
+.button.checkout {
+    color: tomato;
+}
 
-    .button.signup{
-        color: magenta;
-    }
-    ```
+.button.signup{
+    color: magenta;
+}
+```
 
-- **Comments**
+#### <a name=''>Comments</a>
     - Limit the use of rendered comments for production (js & css comments get removed/ minified)
     - Don't use "end div" comments. Use the inspector and dev tools to debug html/ css
     - Comments should be implemented with liquid syntax
