@@ -1,9 +1,13 @@
 ## Table of Contents
 
-  1. [General](#general)
-  1. [HTML & Liquid](#html)
-  1. [CSS](#css)
-  1. [Javascript](#arrays)
-  1. [Performance](#perf)
-  1. [SEO & Data](#seo)
-  1. [More Resources](#moreresources)
+### [General](#general)
+* [Spaces not tabs](#spaces-not-tabs)
+
+### [HTML & Liquid](#html)
+*...
+
+[CSS](#css)
+[Javascript](#arrays)
+[Performance](#perf)
+[SEO & Data](#seo)
+[More Resources](#moreresources)
