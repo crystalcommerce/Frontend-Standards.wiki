@@ -422,40 +422,40 @@ These are the standards used for front-end development projects as well as desig
     }
     ```
 
-- **IDs and Class names**
-    - The use of IDs is not allowed in CSS and should only be used for Javascript.
+#### <a name=''>IDs and Class names</a>
+- The use of IDs is not allowed in CSS and should only be used for Javascript.
 
-    *Bad*
-    ```css
-    #my-div {background: blue;}
-    ```
+*Bad*
+```css
+#my-div {background: blue;}
+```
 
-    *Good*
-    ```css
-    .my-div {background: blue;}
-    ```
+*Good*
+```css
+.my-div {background: blue;}
+```
 
-- **Hacks**
-    - Any CSS hacks should be external from the main CSS document, and should be well commented on why you are using the hack
+#### <a name=''>Hacks</a>
+- Any CSS hacks should be external from the main CSS document, and should be well commented on why you are using the hack
 
-    *Bad*
-    ```css
-    /* custom.global.css */
+*Bad*
+```css
+/* custom.global.css */
 
-    #page-container {background: #000 !important;}
-    ```
+#page-container {background: #000 !important;}
+```
 
-    *Good*
-    ```css
-    /* custom.shame.css */
+*Good*
+```css
+/* custom.shame.css */
 
-    /*  
-    *    Style set with Javascript so I
-    *    need to overwrite it with !important   
-    */
+/*  
+*    Style set with Javascript so I
+*    need to overwrite it with !important   
+*/
 
-    #page-container { background: #000 !important;}
-    ```
+#page-container { background: #000 !important;}
+```
 
 - **Selectors**
     - CSS selectors should not exceed 3 levels deep. If they do, add a class to the element you are selecting. [Read why at csswizardry.com.](http://csswizardry.com/2012/05/keep-your-css-selectors-short/)
