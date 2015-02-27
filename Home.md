@@ -821,7 +821,6 @@ $('#header').find('.active').on('click', function(){
 #### <a name=''>Hidden Content</a>
 - Hidden content such as tabs, carousels and sliders that hide and show content based on user interaction should be limited on how much content is hidden.
 - This especially applys to image content such as banner sliders and product image carousels.
-- Hidden content that uses 
 
 *Bad*
 - A product carousel that shows **4 products** at a time but has **40 total products** to slide through.
@@ -832,8 +831,6 @@ $('#header').find('.active').on('click', function(){
 
 *Best*
 - A product carousel that shows **4 products** at a time and uses lazy load to dynamicly load in more products when needed
-
-**
 
 #### <a name='images-perf'>Images</a>
 - Font-awesome should be used in place of an image whenever possible.
