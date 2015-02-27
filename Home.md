@@ -367,7 +367,7 @@ div a {
 ```
 
 #### <a name=''>Magic Numbers</a>
-- Avoid 'magic numbers' in CSS. <sup>[Refrence](http://css-tricks.com/magic-numbers-in-css/)</sup>
+- Avoid 'magic numbers' in CSS. <sup>[Reference](http://css-tricks.com/magic-numbers-in-css/)</sup>
 - "Magic numbers in CSS refer to values which "work" under some circumstances but are frail and prone to break when those circumstances change. They are usually always related to fonts in some way or another. "
 
 *Bad*
@@ -406,7 +406,7 @@ div a {
 
 - Use responsive units whenever possible.
 - Use `rem` for font-size and `em` for media queries. 
-- `rem` is not supported in older browsers with media queries. <sup>[Refrence](https://bugs.webkit.org/show_bug.cgi?id=78295)</sup>
+- `rem` is not supported in older browsers with media queries. <sup>[Reference](https://bugs.webkit.org/show_bug.cgi?id=78295)</sup>
 - `rem` = Size relative to the body element font-size.
 - `em` = Size relative the parent element font-size.
 
@@ -610,7 +610,7 @@ body {
 ```
 
 #### <a name=''>Partials</a>
-- Use partial files for sass that is going to be used with `@import` <sup>[Refrence](http://sass-lang.com/guide#topic-4)</sup>
+- Use partial files for sass that is going to be used with `@import` <sup>[Reference](http://sass-lang.com/guide#topic-4)</sup>
 - Example `_partial.scss`
 
 *Bad*
@@ -792,7 +792,7 @@ function setSidebar() {
 ```
 
 #### <a name='scope-jquery'>Scope jQuery Lookups</a> 
-- Scope jQuery lookups using `.find()`<sup>[Refrence](http://jsperf.com/jquery-find-vs-context-sel)</sup>
+- Scope jQuery lookups using `.find()`<sup>[Reference](http://jsperf.com/jquery-find-vs-context-sel)</sup>
 
 *Bad*
 ```Javascript
