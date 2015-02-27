@@ -609,7 +609,7 @@ body {
 ```
 
 #### <a name=''>Partials</a>
-- Use partial files for sass that is going to be used with `@import`
+- Use partial files for sass that is going to be used with `@import` <sup>[Refrence](http://sass-lang.com/guide#topic-4)</sup>
 - Example `_partial.scss`
 
 *Bad*
