@@ -866,6 +866,7 @@ $('#header').find('.active').on('click', function(){
 
 #### <a name='perftesting'>Performance Testing</a>
 - You can testing a sites load time, # of requests, and page size all in Google Chrome with [developer tools](https://developer.chrome.com/devtools/docs/network) that are built into Chrome.
+- The network tab has all of these stats as pictured below. (overview has total stats for the page)
 
 ![network tab](https://developer.chrome.com/devtools/docs/network-files/network-overview.png)
 
