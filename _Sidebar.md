@@ -1,6 +1,6 @@
 ## Table of Contents
 
-### [General](#general)
+## [General](#general)
 * [Spaces not tabs](#spaces-not-tabs)
 
 ### [HTML & Liquid](#html)
