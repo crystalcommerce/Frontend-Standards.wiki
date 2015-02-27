@@ -6,7 +6,7 @@ These are the standards used for front-end development projects as well as desig
 
 ## <a name='general'>General</a>
 
-#### <a name='spacing'>Spaces not Tabs</a>
+#### <a name=''>Spaces not Tabs</a>
 
 - Use spaces when coding and not tab characters. Use 4 spaces for a tab.
 
