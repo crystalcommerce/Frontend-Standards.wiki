@@ -35,6 +35,7 @@
 
 * [Use SCSS Format](#use-scss-format)
 * [Partials](#partials)
+* [Formatting](#formatting-scss)
 
 ### [Javascript](#javascript)
 
