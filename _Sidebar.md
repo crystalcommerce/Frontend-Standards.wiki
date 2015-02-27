@@ -19,7 +19,17 @@
 
 ### [CSS](#css)
 
-*
+* [Formatting](#formatting)
+* [CSS3 Over Images](#css3-over-images)
+* [Magic Numbers](#magic-numbers)
+* [Units](#units)
+* [IDs and Class names](#ids-and-class-names)
+* [Hacks](#hacks)
+* [Selectors](#selectors)
+* [Organization](#organization)
+* [Use shorthand when available](#use-shorthand-when-available)
+* [Specify font fallbacks](#Specify font fallbacks)
+* [Positioning](#positioning)
 
 ### [Javascript](#arrays)
 
