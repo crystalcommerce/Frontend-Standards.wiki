@@ -812,6 +812,12 @@ $('#header').find('.active').on('click', function(){
 
 ## <a name='perf'>Performance</a>
 
+#### <a name=''>Page Load & Requests</a>
+- *This will be filled in with recommended stats*
+- Sites should load in less than X seconds
+- Sites should not have more than X requests
+- Sites should not have a page size larger than X mbs
+
 #### <a name='images-perf'>Images</a>
 - Font-awesome should be used in place of an image whenever possible.
 - Image sprites should be used when CSS3 styles are not appropriate and called only once. [CSSTricks has a great article about using image sprites](http://css-tricks.com/css-sprites/), and [spritepad is a helpful tool for making them.](http://spritepad.wearekiss.com/)
@@ -845,7 +851,7 @@ $('#header').find('.active').on('click', function(){
 ```
 
 #### <a name=''>Performance Testing</a>
-- coming soon.
+- You can testing a sites load time, # of requests, and page size all in Google Chrome with [developer tools](https://developer.chrome.com/devtools/docs/network) that are built into Chrome.
 
 ## <a name='seo'>SEO & Data</a>
 
