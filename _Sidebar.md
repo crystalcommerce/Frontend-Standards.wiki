@@ -19,7 +19,7 @@
 
 ### [CSS](#css)
 
-* [Formatting](#formatting)
+* [Formatting](#formatting-css)
 * [CSS3 Over Images](#css3-over-images)
 * [Magic Numbers](#magic-numbers)
 * [Units](#units)
@@ -30,6 +30,8 @@
 * [Use shorthand when available](#use-shorthand-when-available)
 * [Specify font fallbacks](#Specify font fallbacks)
 * [Positioning](#positioning)
+
+### [SASS](#sass)
 
 ### [Javascript](#arrays)
 
