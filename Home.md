@@ -812,7 +812,7 @@ $('#header').find('.active').on('click', function(){
 
 ## <a name='perf'>Performance</a>
 
-#### <a name=''>Page Load & Requests</a>
+#### <a name='pageload'>Page Load & Requests</a>
 - *This will be filled in with recommended stats*
 - Sites should load in less than X seconds
 - Sites should not have more than X requests
@@ -850,7 +850,7 @@ $('#header').find('.active').on('click', function(){
 {{ "head" | css_minify_tag: false }}
 ```
 
-#### <a name=''>Performance Testing</a>
+#### <a name='perftesting'>Performance Testing</a>
 - You can testing a sites load time, # of requests, and page size all in Google Chrome with [developer tools](https://developer.chrome.com/devtools/docs/network) that are built into Chrome.
 
 ## <a name='seo'>SEO & Data</a>
