@@ -677,7 +677,7 @@ $font-main: 'Helvetica';
 })();
 ```
 
-#### <a name=''>Use single quotes for strings</a>
+#### <a name='singlequotes'>Use single quotes for strings</a>
 
 *Bad*
 ```Javascript
@@ -689,7 +689,7 @@ var myString = "no double quotes \"without\" escapes <div class=\"gross\"></div>
 var myString = 'now we can "freely" use double quotes <div class="yay"></div>'
 ```
 
-#### <a name=''>Use braces for multi-line blocks</a>
+#### <a name='braces'>Use braces for multi-line blocks</a>
 
 *Bad*
 ```Javascript
@@ -723,7 +723,7 @@ MYsupa_coolVAR = 'please no...';
 var superCool = 'thank you...';
 ```
 
-#### <a name=''>Use evaluation shortcuts</a>
+#### <a name='eval-shortcuts'>Use evaluation shortcuts</a>
 
 *Bad*
 ```Javascript
@@ -739,7 +739,7 @@ if (name){
 }
 ```
 
-#### <a name=''>Object & Array Creation</a>
+#### <a name='objects-arrays'>Object & Array Creation</a>
 - Use literal syntax for object and array creation
 
 *Bad*
@@ -756,7 +756,7 @@ var items = [];
 var fruits = {};
 ```
 
-#### <a name=''>Cache jQuery lookups</a>
+#### <a name='cache-jquery'>Cache jQuery lookups</a>
 
 *Bad*
 ```Javascript
@@ -785,7 +785,7 @@ function setSidebar() {
 }
 ```
 
-#### <a name=''>Scope jQuery Lookups</a> 
+#### <a name='scope-jquery'>Scope jQuery Lookups</a> 
 - Scope jQuery lookups using `.find()`<sup>[Refrence](http://jsperf.com/jquery-find-vs-context-sel)</sup>
 
 *Bad*
