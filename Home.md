@@ -28,9 +28,9 @@ These are the standards used for front-end development projects as well as desig
 
 ![Imgur](http://i.imgur.com/w78CPQb.png)
 
-- **Attribution**
-    - *Note: this needs to be updated*
-    - Edit [humans.txt](https://github.com/crystalcommerce/Heisenberg/blob/master/humans.txt) to include the designer, dev and client names for the project. [Read about the robots.txt initiative.](http://humanstxt.org/)
+#### <a name=''>Attribution</a>
+- *Note: this needs to be updated*
+- Edit [humans.txt](https://github.com/crystalcommerce/Heisenberg/blob/master/humans.txt) to include the designer, dev and client names for the project. [Read about the robots.txt initiative.](http://humanstxt.org/)
 
 ## <a name='html'>HTML & Liquid</a>
 
