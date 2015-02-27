@@ -818,6 +818,18 @@ $('#header').find('.active').on('click', function(){
 - Sites should not have more than X requests
 - Sites should not have a page size larger than X mbs
 
+#### <a name=''>Hidden Content</a>
+- Hidden content such as tabs, carousels and sliders that hide and show content based on user interaction should be limited on how much content is hidden.
+- This especially applys to image content such as banner sliders and product image carousels.
+
+*Bad*
+- A product carousel that shows 4 products at a time but has 40 total products to slide through.
+
+*Better*
+- A product carousel that shows 4 products at a time and only has 16 total products to slide through.
+
+**
+
 #### <a name='images-perf'>Images</a>
 - Font-awesome should be used in place of an image whenever possible.
 - Image sprites should be used when CSS3 styles are not appropriate and called only once. [CSSTricks has a great article about using image sprites](http://css-tricks.com/css-sprites/), and [spritepad is a helpful tool for making them.](http://spritepad.wearekiss.com/)
