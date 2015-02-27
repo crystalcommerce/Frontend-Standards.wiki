@@ -1,6 +1,6 @@
-## [Overview](#overview)
+### [Overview](#overview)
 
-## [General](#general)
+### [General](#general)
 * [Spaces not tabs](#spaces-not-tabs)
 
 ### [HTML & Liquid](#html)
