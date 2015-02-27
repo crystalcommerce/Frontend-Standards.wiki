@@ -52,6 +52,7 @@
 ### [Performance](#perf)
 
 * [Page Load & Requests](#pageload)
+* [Hidden Content](#hidden-content)
 * [Images](#images-perf)
 * [Google Fonts](#google-fonts)
 * [Config.yml](#config)
