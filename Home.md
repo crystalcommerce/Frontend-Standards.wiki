@@ -813,7 +813,7 @@ $('#header').find('.active').on('click', function(){
 ## <a name='perf'>Performance</a>
 
 #### <a name='pageload'>Page Load & Requests</a>
-- *This will be filled in with recommended stats*
+- *This will be filled in with recommended stats in the future*
 - Sites should load in less than X seconds
 - Sites should not have more than X requests
 - Sites should not have a page size larger than X mbs
@@ -830,7 +830,9 @@ $('#header').find('.active').on('click', function(){
 - A product carousel that shows **4 products** at a time and only has **16 total** products to slide through.
 
 *Best*
-- A product carousel that shows **4 products** at a time and uses lazy load to dynamicly load in more products when needed
+- A product carousel that shows **4 products** at a time and uses **lazy load** to dynamicly load in more products when needed
+
+
 
 #### <a name='images-perf'>Images</a>
 - Font-awesome should be used in place of an image whenever possible.
@@ -856,6 +858,7 @@ $('#header').find('.active').on('click', function(){
 #### <a name='config'>Config.yml</a>
 - Use the `config.yml` to include CSS & JS
 - The config.yml will minify concatenate JS & CSS into fewer files.
+- The config.yml is setup to load CSS in the head and JS in the footer.
 - [More info at docs.cc.com](http://docs.crystalcommerce.com/features/theme_config.html)
 
 *Good*
