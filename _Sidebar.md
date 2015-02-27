@@ -51,9 +51,11 @@
 
 ### [Performance](#perf)
 
+* [Page Load & Requests](#pageload)
 * [Images](#images-perf)
 * [Google Fonts](#google-fonts)
 * [Config.yml](#config)
+* [Performance Testing](#perftesting)
 
 ### [SEO & Data](#seo)
 
