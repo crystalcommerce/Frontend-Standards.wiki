@@ -34,7 +34,7 @@ These are the standards used for front-end development projects as well as desig
 
 ### <a name='html'>HTML & Liquid</a>
 
-- **HTML 5 Doctype**
+- **HTML5 Doctype**
     - Use the HTML 5 doctype at the top of your website
 
     *Bad*
