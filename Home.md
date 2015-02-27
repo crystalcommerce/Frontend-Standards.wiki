@@ -589,25 +589,51 @@ div {
 }
 ```
  
-## <a name=''>SASS</a>
+## <a name='sass'>SASS</a>
 
-#### <a name=''>SCSS Format</a>
-- Use the SCSS format.
+#### <a name=''>Use SCSS Format</a>
+- Use the SCSS format. `.scss`
 *Bad*
-```
-filename.sass
+```sass
+// filename.sass
+body
+  font: 100% $font-stack
 ```
 
 *Good*
+```scss
+// filename.scss
+body {
+  font: 100% $font-stack;
+}
 ```
-filename.scss
+
+#### <a name=''>Partials</a>
+- Use partial files for sass that is going to be used with `@import`
+- Example `_partial.scss`
+
+*Bad*
+```scss
+// fonts.scss
+$font-main: 'Helvetica';
 ```
+
+
+*Good*
+```scss
+// _fonts.scss
+$font-main: 'Helvetica';
+
+// main.scss
+@import 'fonts';
+```
+
 
 #### <a name='formatting-scss'>Formatting</a>
 - Use a blank line above selector that has styles. Use a blank line after a selector.
 
- ```css
- .news {
+```css
+.news {
      width: 100%;
 
      article {
@@ -620,159 +646,161 @@ filename.scss
       
       }
     
-  }
-  ```
+}
+```
     
+## <a name='javascript'>Javascript</a> 
 
-### <a name='javascript'>Javascript</a> 
+#### <a name=''>Semi-colons</a>
 
-- **Semi-colons**
+*Bad*
+```Javascript
+(function() {
+  var name = 'Skywalker'
+  return name
+})()
+```
 
-    *Bad*
-    ```Javascript
-    (function() {
-      var name = 'Skywalker'
-      return name
-    })()
-    ```
+*Good*
+```Javascript
+(function() {
+  var name = 'Skywalker';
+  return name;
+})();
+```
 
-    *Good*
-    ```Javascript
-    (function() {
-      var name = 'Skywalker';
-      return name;
-    })();
-    ```
+*Even Better*
+```Javascript
+;(function() {
+  var name = 'Skywalker';
+  return name;
+})();
+```
 
-    *Even Better*
-    ```Javascript
-    ;(function() {
-      var name = 'Skywalker';
-      return name;
-    })();
-    ```
+#### <a name=''>Use single quotes for strings**</a>
 
-- **Use single quotes for strings**
+*Bad*
+```Javascript
+var myString = "no double quotes \"without\" escapes <div class=\"gross\"></div>"
+```
 
-    *Bad*
-    ```Javascript
-    var myString = "no double quotes \"without\" escapes <div class=\"gross\"></div>"
-    ```
+*Good*
+```Javascript
+var myString = 'now we can "freely" use double quotes <div class="yay"></div>'
+```
 
-    *Good*
-    ```Javascript
-    var myString = 'now we can "freely" use double quotes <div class="yay"></div>'
-    ```
+#### <a name=''>Use braces for multi-line blocks</a>
 
-- **Use braces for multi-line blocks**
+*Bad*
+```Javascript
+if (test)
+    return false;
+```
 
-    *Bad*
-    ```Javascript
-    if (test)
-        return false;
-    ```
+*Good*
+```Javascript
 
-    *Good*
-    ```Javascript
+if(test) return false;
 
-    if(test) return false;
+//or
 
-    //or
+if(test){
+    return false;
+}
+```
 
-    if(test){
-        return false;
-    }
-    ```
+#### <a name=''>Variable Names</a>
 
-- **Use `var` to declare variables with camelCase formatting**
+* Use `var` to declare variables with camelCase formatting
 
-    *Bad*
-    ```Javascript
-    MYsupa_coolVAR = 'please no...';
-    ```
+*Bad*
+```Javascript
+MYsupa_coolVAR = 'please no...';
+```
 
-    *Good*
-    ```Javascript
-    var superCool = 'thank you...';
-    ```
+*Good*
+```Javascript
+var superCool = 'thank you...';
+```
 
-- **Use evaluation shortcuts**
+#### <a name=''>Use evaluation shortcuts</a>
 
-    *Bad*
-    ```Javascript
-    if (name !== ''){
-        // do this
-    }
-    ```
+*Bad*
+```Javascript
+if (name !== ''){
+    // do this
+}
+```
 
-    *Good*
-    ```Javascript
-    if (name){
-        // do this
-    }
-    ```
+*Good*
+```Javascript
+if (name){
+    // do this
+}
+```
 
-- **Use literal syntax for object and array creation**
+#### <a name=''>Object & Array Creation</a>
+- Use literal syntax for object and array creation
 
-    *Bad*
-    ```Javascript
-    var items = new Array();
+*Bad*
+```Javascript
+var items = new Array();
 
-    var fruits = new Object();
-    ```
+var fruits = new Object();
+```
 
-    *Good*
-    ```Javascript
-    var items = [];
+*Good*
+```Javascript
+var items = [];
 
-    var fruits = {};
-    ```
+var fruits = {};
+```
 
-- **Cache jQuery lookups**
+#### <a name=''>Cache jQuery lookups</a>
 
-    *Bad*
-    ```Javascript
-    function setSidebar() {
-      $('.sidebar').hide();
+*Bad*
+```Javascript
+function setSidebar() {
+  $('.sidebar').hide();
 
-      // do this
+  // do this
 
-      $('.sidebar').css({
-        'background-color': 'pink'
-      });
-    }
-    ```
+  $('.sidebar').css({
+    'background-color': 'pink'
+  });
+}
+```
 
-    *Good*
-    ```Javascript
-    function setSidebar() {
-      var $sidebar = $('.sidebar');
-      $sidebar.hide();
+*Good*
+```Javascript
+function setSidebar() {
+  var $sidebar = $('.sidebar');
+  $sidebar.hide();
 
-      // do this
+  // do this
 
-      $sidebar.css({
-        'background-color': 'pink'
-      });
-    }
-    ```
+  $sidebar.css({
+    'background-color': 'pink'
+  });
+}
+```
 
-- **Scope jQuery lookups using `.find()`**
-    - [See why at jsperf](http://jsperf.com/jquery-find-vs-context-sel)
+#### <a name=''>Scope jQuery Lookups</a> 
+- Scope jQuery lookups using `.find()`<sup>[Refrence](http://jsperf.com/jquery-find-vs-context-sel)</sup>
 
-    *Bad*
-    ```Javascript
-    $('.active').on('click', function(){
-        // do this
-    });
-    ```
+*Bad*
+```Javascript
+$('.active').on('click', function(){
+    // do this
+});
+```
 
-    *Good*
-    ```Javascript
-    $('#header').find('.active').on('click', function(){
-       // do this 
-    });
-    ```
+*Good*
+```Javascript
+$('#header').find('.active').on('click', function(){
+   // do this 
+});
+```
 
 - **More**
     - Standards for more advanced javascript and jQuery can be found [here](https://github.com/crystalcommerce/FrontendStandards/blob/master/JAVASCRIPT.md) (Work in progress)
