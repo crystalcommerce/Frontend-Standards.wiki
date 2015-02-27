@@ -677,7 +677,7 @@ $font-main: 'Helvetica';
 })();
 ```
 
-#### <a name=''>Use single quotes for strings**</a>
+#### <a name=''>Use single quotes for strings</a>
 
 *Bad*
 ```Javascript
@@ -702,7 +702,7 @@ if (test)
 
 if(test) return false;
 
-//or
+// or
 
 if(test){
     return false;
@@ -805,101 +805,103 @@ $('#header').find('.active').on('click', function(){
 - **More**
     - Standards for more advanced javascript and jQuery can be found [here](https://github.com/crystalcommerce/FrontendStandards/blob/master/JAVASCRIPT.md) (Work in progress)
 
-### <a name='perf'>Performance</a>
+## <a name='perf'>Performance</a>
 
-- **Images:**
-    - Font-awesome should be used in place of an image whenever possible.
-    - Image sprites should be used when CSS3 styles are not appropriate and called only once. [CSSTricks has a great article about using image sprites](http://css-tricks.com/css-sprites/), and [spritepad is a helpful tool for making them.](http://spritepad.wearekiss.com/)
-    - Use as few images as possible.
-    - PNGs should be optimized to reduce file size. [TinyPNG is a great tool for this.](https://tinypng.com/). They should also only be used when transparency is important. *Almost all slider images should be jpgs*.
+#### <a name='images-perf'>Images</a>
+- Font-awesome should be used in place of an image whenever possible.
+- Image sprites should be used when CSS3 styles are not appropriate and called only once. [CSSTricks has a great article about using image sprites](http://css-tricks.com/css-sprites/), and [spritepad is a helpful tool for making them.](http://spritepad.wearekiss.com/)
+- Use as few images as possible.
+- PNGs should be optimized to reduce file size. [TinyPNG is a great tool for this.](https://tinypng.com/). They should also only be used when transparency is important. *Almost all slider images should be jpgs*.
 
 
-- **Google Fonts**
-    - You can include multiple Google Web Fonts with one `<link>` tag. This limits the amount of requests to their server to 1. <sup>[Reference](https://developers.google.com/fonts/docs/getting_started#Syntax)</sup>
+#### <a name=''>Google Fonts</a>
+- You can include multiple Google Web Fonts with one `<link>` tag. This limits the amount of requests to their server to 1. <sup>[Reference](https://developers.google.com/fonts/docs/getting_started#Syntax)</sup>
 
-    *Bad*
-    ```html
-    <link href='http://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
-    <link href='http://fonts.googleapis.com/css?family=Roboto' rel='stylesheet' type='text/css'>
-    ```
+*Bad*
+```html
+<link href='http://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
+<link href='http://fonts.googleapis.com/css?family=Roboto' rel='stylesheet' type='text/css'>
+```
 
-    *Good*
-    ```html
-    <link href='http://fonts.googleapis.com/css?family=Open+Sans|Roboto' rel='stylesheet' type='text/css'>
-    ```
+*Good*
+```html
+<link href='http://fonts.googleapis.com/css?family=Open+Sans|Roboto' rel='stylesheet' type='text/css'>
+```
 
-- **Config.yml**
-    - Use the `config.yml` to include CSS & JS
-    - The config.yml will minify concatenate JS & CSS into fewer files.
-    - [More info at docs.cc.com](http://docs.crystalcommerce.com/features/theme_config.html)
-    
-    *Good*
-    ```html
-    {% comment %} This minifies the CSS by setting it to false {% endcomment %}
-    {{ "head" | css_minify_tag: false }}
-    ```
+#### <a name='config'>Config.yml</a>
+- Use the `config.yml` to include CSS & JS
+- The config.yml will minify concatenate JS & CSS into fewer files.
+- [More info at docs.cc.com](http://docs.crystalcommerce.com/features/theme_config.html)
 
-### <a name='seo'>SEO & Data</a>
+*Good*
+```html
+{% comment %} This minifies the CSS by setting it to false {% endcomment %}
+{{ "head" | css_minify_tag: false }}
+```
 
-- **Schema Data**
-    - Use schema data when applicable. You can test the data with [Google's Structured Data Testing Tool](http://www.google.com/webmasters/tools/richsnippets). More info at [Schema.org](http://schema.org)
-  - [Schema Product Data](http://schema.org/Product)
-  - [Schema Organization Data](http://schema.org/Organization)
+#### <a name=''>Performance Testing</a>
+- coming soon.
 
-    *Good*
-    ```html
-    <div class="product" itemscope itemtype="http://schema.org/Product">
+## <a name='seo'>SEO & Data</a>
 
-        <h5 class="name" itemprop="name">My Product</h5>
+#### <a name=''>Schema Data</a>
+- Use schema data when applicable. You can test the data with [Google's Structured Data Testing Tool](http://www.google.com/webmasters/tools/richsnippets). More info at [Schema.org](http://schema.org)
+- [Schema Product Data](http://schema.org/Product)
+- [Schema Organization Data](http://schema.org/Organization)
 
-        <div itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+*Good*
+```html
+<div class="product" itemscope itemtype="http://schema.org/Product">
 
-            <span class="price" itemprop="price" content="5.99">$5.99</span>
+    <h5 class="name" itemprop="name">My Product</h5>
 
-        </div>
+    <div itemprop="offers" itemscope itemtype="http://schema.org/Offer">
 
-        <a href="/product">
-            <img src="product.jpg" alt="My Product" />
-        </a>
+        <span class="price" itemprop="price" content="5.99">$5.99</span>
 
     </div>
-    ```
 
-    *Bad*
-    ```html
-    <div class="product">
+    <a href="/product">
+        <img src="product.jpg" alt="My Product" />
+    </a>
 
-        <h5 class="name">My Product</h5>
-        <span class="price">$5.99</span>
+</div>
+```
 
-        <a href="/product">
-            <img src="product.jpg" alt="My Product" />
-        </a>
+*Bad*
+```html
+<div class="product">
 
-    </div>
-    ```
+    <h5 class="name">My Product</h5>
+    <span class="price">$5.99</span>
 
-- **Use text instead of images**
+    <a href="/product">
+        <img src="product.jpg" alt="My Product" />
+    </a>
 
-    *Bad*
-    ```html
-    <img src="{{ "fancy_looking_store_name.jpg" | asset_url }} alt="CC's Cards and More!">
-    ```
+</div>
+```
 
-    *Good*
-    ```html
-    <div class="logotype">CC's Cards and More!</div>
-    ```
+#### <a name='text-noimages'>Use text instead of images</a>
 
-    ```css
-    .logotype {
-        color: tomato;
-        font-weight: 2em;
-        font-family: 'Raleway', 'Helvetica', 'Arial', sans-serif;
-    }
-    ```
+*Bad*
+```html
+<img src="{{ "fancy_looking_store_name.jpg" | asset_url }} alt="CC's Cards and More!">
+```
+
+*Good*
+```html
+<div class="logotype">CC's Cards and More!</div>
+```
+
+```css
+.logotype {
+    color: tomato;
+    font-weight: 2em;
+    font-family: 'Raleway', 'Helvetica', 'Arial', sans-serif;
+}
+```
 
 ### <a name='moreresources'>External Resources</a>
 
-- [View more resources](https://github.com/crystalcommerce/Heisenberg/wiki/External-Resources)
 - [TMW Front-end guidelines](https://github.com/tmwagency/TMW-frontend-guidelines/blob/master/Front-End%20development%20guidelines.mdown)
