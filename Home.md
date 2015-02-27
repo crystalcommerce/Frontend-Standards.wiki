@@ -589,7 +589,7 @@ div {
 }
 ```
  
-## <a name='sass'>SASS</a>
+## <a name='sass-heading'>SASS</a>
 
 #### <a name=''>Use SCSS Format</a>
 - Use the SCSS format. `.scss`
