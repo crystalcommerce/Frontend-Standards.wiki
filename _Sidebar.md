@@ -1,5 +1,3 @@
-## Table of Contents
-
 ## [General](#general)
 * [Spaces not tabs](#spaces-not-tabs)
 
