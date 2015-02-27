@@ -6,7 +6,7 @@ These are the standards used for front-end development projects as well as desig
 
 ## <a name='general'>General</a>
 
-### <a name=''>Spaces not Tabs</a>
+#### <a name=''>Spaces not Tabs</a>
 
 - Use spaces when coding and not tab characters. Use 4 spaces for a tab.
 
@@ -177,250 +177,252 @@ nav li {
     </div><!-- end container -->
     ```
 
-- **Minimum DOM Size**
-    - Keep the DOM size to a minimum and don't use unnecessary elements
+#### <a name=''>Minimum DOM Size</a>
+- Keep the DOM size to a minimum and don't use unnecessary elements
 
-    *Bad*
-    ```html
-    <div class="wrapper">
-        <div class="inner">
-            <div class="content">
-                <p>This is unnecessary</p>
-            </div>
+*Bad*
+```html
+<div class="wrapper">
+    <div class="inner">
+        <div class="content">
+            <p>This is unnecessary</p>
         </div>
     </div>
-    ```
+</div>
+```
 
-    *Good*
-    ```html
-    <div class="content">
-        <p>This is better</p>
-    </div>
-    ```
+*Good*
+```html
+<div class="content">
+    <p>This is better</p>
+</div>
+```
 
-    - Avoid using foundation classes to hide/show mobile and desktop versions of similar elements. Instead use CSS to transform these elements so that they look good at any screen size. This is especially important for product displays as they are very heavy for both the server and customer viewing the site.
+- Avoid using foundation classes to hide/show mobile and desktop versions of similar elements. Instead use CSS to transform these elements so that they look good at any screen size. This is especially important for product displays as they are very heavy for both the server and customer viewing the site.
 
-    *Bad*
-    ```html
-    <div class="list hide-for-small">
-        <!-- desktop advanced list -->
-    </div>
+*Bad*
+```html
+<div class="list hide-for-small">
+    <!-- desktop advanced list -->
+</div>
 
-    <div class="list show-for-medium-up">
-        <!-- mobile advanced list -->
-    </div>
-    ```
+<div class="list show-for-medium-up">
+    <!-- mobile advanced list -->
+</div>
+```
 
-    *Good*
-    ```html
-    <div class="list">
-        <!-- advanced list that looks good at all sizes -->
-    </div>
-    ```
+*Good*
+```html
+<div class="list">
+    <!-- advanced list that looks good at all sizes -->
+</div>
+```
 
-- **Images**
-    - Use the asset_url for including images and other assets
-    - `asset_url` returns asset path relative to the current theme’s asset directory on the cdn
+#### <a name=''>Images</a>
+- Use the asset_url for including images and other assets
+- `asset_url` returns asset path relative to the current theme’s asset directory on the cdn
 
-    *Bad*
-    ```html
-    <img src="files/assets/myimage.jpg">
-    ```
+*Bad*
+```html
+<img src="files/assets/myimage.jpg">
+```
 
-    *Good*
-    ```html
-    <img src="{{ "myimage.jpg" | asset_url }}">
-    ```
+*Good*
+```html
+<img src="{{ "myimage.jpg" | asset_url }}">
+```
 
-    *Output*
-    ```html
-    <img src="http://cdn2.crystalcommerce.com/themes/clients/MyClient/assets/myimage.jpg">
-    ```
+*Output*
+```html
+<img src="http://cdn2.crystalcommerce.com/themes/clients/MyClient/assets/myimage.jpg">
+```
 
-    - Alt values: Static images require an alt value for accessibility and SEO. The alt value should reflect the content of the image (assuming there is no text describing it nearby) and the action if applicable. If the image is purely decorative, use the CSS `background-image` property instead to remove it from the document. [Read more about alt accessibility at webaim.org.](http://webaim.org/techniques/alttext/)
+- Alt values: Static images require an alt value for accessibility and SEO. The alt value should reflect the content of the image (assuming there is no text describing it nearby) and the action if applicable. If the image is purely decorative, use the CSS `background-image` property instead to remove it from the document. [Read more about alt accessibility at webaim.org.](http://webaim.org/techniques/alttext/)
 
-    *Bad*
-    ```html
-    <a href="/george_washington" class="portrait">
-        <img src="{{ "president.jpg" | asset_url }}" alt="">
-    </a>
+*Bad*
+```html
+<a href="/george_washington" class="portrait">
+    <img src="{{ "president.jpg" | asset_url }}" alt="">
+</a>
 
-    <img src="{{ "decorative-scroll.jpg" | asset_url }}" alt="">
+<img src="{{ "decorative-scroll.jpg" | asset_url }}" alt="">
 
-    <p>Everyone's favorite president</p>
-    ```
+<p>Everyone's favorite president</p>
+```
 
-    *Good*
-    ```html
-    <a href="/george_washington">
-        <img src="{{ "president.jpg" | asset_url }}" alt="A painting of George Washington. Click to learn more about him.">
-    </a>
-    
-    <p>Everyone's favorite president</p>
-    ```
+*Good*
+```html
+<a href="/george_washington">
+    <img src="{{ "president.jpg" | asset_url }}" alt="A painting of George Washington. Click to learn more about him.">
+</a>
 
-    ```css
-    .portrait::after {
-        background-image: url('assets/img/decorative-scroll.jpg');
-        content: '';
+<p>Everyone's favorite president</p>
+```
+
+```css
+.portrait::after {
+    background-image: url('assets/img/decorative-scroll.jpg');
+    content: '';
+}
+```
+
+#### <a name=''>Form Fields</a>
+- Use `<label>` fields to label each form field. The for attribute should associate itself with the input field, so users can click the labels and obtain focus. Using the placeholder value alone is not adequate because it is often skipped by screen-readers. [Read more about accessible web forms at webaim.org](http://webaim.org/techniques/forms/controls)
+
+*Bad*
+```html
+<input id="name" type="text" placeholder="Enter your name">
+```
+
+*Good*
+```html
+<label for="name">Your Name</label>
+<input id="name" type="text" placeholder="Enter your name">
+```
+
+#### <a name=''>Liquid Logic</a>
+- Avoid long liquid statements that have lots of operators. Simplify your statements using available tools such as `{% assign %}`, `{% for %}`, `{% unless %}`, and `{% != %}'`.
+
+*Bad*
+```html
+{% if site.pagename == 'home' or site.pagename == 'buylist' or site.pagename == 'about_us' or site.pagename == 'multi_search' or site.pagename == 'category_browse'  or [...] %} 
+    <!-- show this thing -->
+{% endif %}
+```
+
+*Good*
+```html
+{% if site.pagename != 'advanced_search' %}
+    <!-- show this thing -->
+{% endif %}
+```
+
+## <a name='css'>CSS</a>
+
+#### <a name='formatting-css'>Formatting</a>
+- All CSS declarations should have a space after the property colon and a trailing semi-colon. 
+- CSS properties should be alphabetized (use your best judgment if there are prefixes). 
+- Put a hard return after each selector's closing `}`. 
+- Put a space between the descriptor and the opening `{`.
+- Do not nest rules with indentation.
+
+*Bad*
+```CSS
+div{
+    padding:1em;
+    border-radius:5px;
+    border: 1px solid tomato;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px
     }
-    ```
-
-- **Form Fields**
-    - Use `<label>` fields to label each form field. The for attribute should associate itself with the input field, so users can click the labels and obtain focus. Using the placeholder value alone is not adequate because it is often skipped by screen-readers. [Read more about accessible web forms at webaim.org](http://webaim.org/techniques/forms/controls)
-    
-    *Bad*
-    ```html
-    <input id="name" type="text" placeholder="Enter your name">
-    ```
-
-    *Good*
-    ```html
-    <label for="name">Your Name</label>
-    <input id="name" type="text" placeholder="Enter your name">
-    ```
-
-- **Liquid Logic**
-    - Avoid long liquid statements that have lots of operators. Simplify your statements using available tools such as `{% assign %}`, `{% for %}`, `{% unless %}`, and `{% != %}'`.
-
-    *Bad*
-    ```html
-    {% if site.pagename == 'home' or site.pagename == 'buylist' or site.pagename == 'about_us' or site.pagename == 'multi_search' or site.pagename == 'category_browse'  or [...] %} 
-        <!-- show this thing -->
-    {% endif %}
-    ```
-
-    *Good*
-    ```html
-    {% if site.pagename != 'advanced_search' %}
-        <!-- show this thing -->
-    {% endif %}
-    ```
-
-### <a name='css'>CSS</a>
-
-- **Formatting**: 
-    - All CSS declarations should have a space after the property colon and a trailing semi-colon. 
-    - CSS properties should be alphabetized (use your best judgment if there are prefixes). 
-    - Put a hard return after each selector's closing `}`. 
-    - Put a space between the descriptor and the opening `{`.
-    - Do not nest rules with indentation.
-
-    *Bad*
-    ```CSS
-    div{
-        padding:1em;
-        border-radius:5px;
-        border: 1px solid tomato;
-        -webkit-border-radius: 5px;
-        -moz-border-radius: 5px
-        }
-        div a{
-            padding: 1.5em;
-        }
-    ```
-    *Good*
-    ```CSS
-    div {
-        border: 1px solid tomato;
-        padding: 1em;
-
-        border-radius: 5px;
-        -moz-border-radius: 5px;
-        -webkit-border-radius: 5px;
-    }
-
-    div a {
+    div a{
         padding: 1.5em;
     }
-    ```
+```
+*Good*
+```CSS
+div {
+    border: 1px solid tomato;
+    padding: 1em;
 
-- **CSS3 Over Images**
-    - Use CSS3 properties whenever possible to avoid the usage of images. Check [can I use](http://caniuse.com/) for newer CSS properties (such as clip-mask) to ensure they are decently supported.
+    border-radius: 5px;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+}
 
-    *Bad*
-    ```html
-    <a href="/sign_up">
-        <img src="{{ "button.jpg" | asset_url }}" alt="Go to sign up page">
-    </a>
-    ```
+div a {
+    padding: 1.5em;
+}
+```
 
-    *Good*
-    ```html
-    <a href="/sign_up" class="button sign-up">Sign Up!</a>
-    ```
+#### <a name=''>CSS3 Over Images</a>
+- Use CSS3 properties whenever possible to avoid the usage of images. Check [can I use](http://caniuse.com/) for newer CSS properties (such as clip-mask) to ensure they are decently supported.
+- This allows us to make less requests to the server which will also allow the site to load quicker.
 
-    ```css
-    .button {
-        border-radius: 5px;
-        border: 1px solid black;
-        padding: 1rem;
-    }
+*Bad*
+```html
+<a href="/sign_up">
+    <img src="{{ "button.jpg" | asset_url }}" alt="Go to sign up page">
+</a>
+```
 
-    .sign-up{
-        background: -webkit-gradient(linear, left top, left bottom, 
-                    color-stop(0%,rgba(255,255,255,1)), 
-                    color-stop(100%,rgba(200,200,200,1)));
-                    color: white;
-    }
-    ```
-- **Magic Numbers**: 
-    - Avoid 'magic numbers' in CSS. <sup>[Refrence](http://css-tricks.com/magic-numbers-in-css/)</sup>
-    - "Magic numbers in CSS refer to values which "work" under some circumstances but are frail and prone to break when those circumstances change. They are usually always related to fonts in some way or another. "
-    
-    *Bad*
-    ```css
-    .site-nav > li:hover .dropdown {
-      position: absolute;
-      top: 37px;
-      left: 0;
-    }
-    ```
-    *Good*
-    ```css
-    .site-nav > li:hover .dropdown {
-      position: absolute;
-      top: 100%;
-      left: 0;
-    }
-    ```
+*Good*
+```html
+<a href="/sign_up" class="button sign-up">Sign Up!</a>
+```
 
-- **Units**: 
-    - 0 value requires no units.
+```css
+.button {
+    border-radius: 5px;
+    border: 1px solid black;
+    padding: 1rem;
+}
 
-    *Bad*
-    ```css
-    .my-div {
-        margin: 0px;
-    }
-    ```
+.sign-up{
+    background: -webkit-gradient(linear, left top, left bottom, 
+                color-stop(0%,rgba(255,255,255,1)), 
+                color-stop(100%,rgba(200,200,200,1)));
+                color: white;
+}
+```
 
-    *Good*
-    ```css
-    .my-div {
-        margin: 0;
-    }
-    ```
+#### <a name=''>Magic Numbers</a>
+- Avoid 'magic numbers' in CSS. <sup>[Refrence](http://css-tricks.com/magic-numbers-in-css/)</sup>
+- "Magic numbers in CSS refer to values which "work" under some circumstances but are frail and prone to break when those circumstances change. They are usually always related to fonts in some way or another. "
 
-    - Use responsive units whenever possible.
-    - Use `rem` for font-size and `em` for media queries. 
-    - `rem` is not supported in older browsers with media queries. <sup>[Refrence](https://bugs.webkit.org/show_bug.cgi?id=78295)</sup>
-    - `rem` = Size relative to the body element font-size.
-    - `em` = Size relative the parent element font-size.
+*Bad*
+```css
+.site-nav > li:hover .dropdown {
+  position: absolute;
+  top: 37px;
+  left: 0;
+}
+```
+*Good*
+```css
+.site-nav > li:hover .dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+}
+```
 
-    *Good*
-    ```css
-    .my-div {
-        font-size: 1rem;
-        width: 10%;
-    }
-    ```
-    *Bad*
-    ```css
-    .my-div {
-        font-size: 16px;
-    }
-    ```
+#### <a name=''>Units</a>
+- 0 value requires no units.
+
+*Bad*
+```css
+.my-div {
+    margin: 0px;
+}
+```
+
+*Good*
+```css
+.my-div {
+    margin: 0;
+}
+```
+
+- Use responsive units whenever possible.
+- Use `rem` for font-size and `em` for media queries. 
+- `rem` is not supported in older browsers with media queries. <sup>[Refrence](https://bugs.webkit.org/show_bug.cgi?id=78295)</sup>
+- `rem` = Size relative to the body element font-size.
+- `em` = Size relative the parent element font-size.
+
+*Good*
+```css
+.my-div {
+    font-size: 1rem;
+    width: 10%;
+}
+```
+*Bad*
+```css
+.my-div {
+    font-size: 16px;
+}
+```
 
 #### <a name=''>IDs and Class names</a>
 - The use of IDs is not allowed in CSS and should only be used for Javascript.
@@ -457,138 +459,152 @@ nav li {
 #page-container { background: #000 !important;}
 ```
 
-- **Selectors**
-    - CSS selectors should not exceed 3 levels deep. If they do, add a class to the element you are selecting. [Read why at csswizardry.com.](http://csswizardry.com/2012/05/keep-your-css-selectors-short/)
+#### <a name=''>Selectors</a>
+- CSS selectors should not exceed 3 levels deep. If they do, add a class to the element you are selecting. [Read why at csswizardry.com.](http://csswizardry.com/2012/05/keep-your-css-selectors-short/)
 
-    *Bad*
-    ```css
-    .content .product-container > .product .inner .name + .price {
-        font-weight: bold;
-    }
-    ```
+*Bad*
+```css
+.content .product-container > .product .inner .name + .price {
+    font-weight: bold;
+}
+```
 
-    *Good*
-    ```css
-    .product-container .price {
-        font-weight: bold;
-    }
-    ```
+*Good*
+```css
+.product-container .price {
+    font-weight: bold;
+}
+```
 
-- **Organization**
-    - Do not use multiple selector declarations to write duplicate styles or to style the same element. 
+#### <a name=''>Organization</a>
+- Do not use multiple selector declarations to write duplicate styles or to style the same element. 
 
-    *Bad*
-    ```html
-    <h4><p>My content<p></h4>
-    ```
+*Bad*
+```html
+<h4><p>My content<p></h4>
+```
 
-    ```css
-    h4 {
-        font-family: 'Helvetica', 'Arial', sans-serif;
-    }
+```css
+h4 {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+}
 
-    p {
-        color: tomato;
-        font-family: 'Helvetica', 'Arial', sans-serif;
-    }
+p {
+    color: tomato;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+}
 
-    [...]
+[...]
 
-    p {
-        font-weight: bold;
-    }
-    ```
+p {
+    font-weight: bold;
+}
+```
 
-    *Good*
-    ```html
-    <h4><p>My content<p></h4>
-    ```
+*Good*
+```html
+<h4><p>My content<p></h4>
+```
 
-    ```css
-    h4, p {
-        font-family: 'Helvetica', 'Arial', sans-serif;
-    }
+```css
+h4, p {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+}
 
-    p {
-        color: tomato;
-        font-weight: bold;
-    }
-    ```
+p {
+    color: tomato;
+    font-weight: bold;
+}
+```
 
-    - Sections of CSS should be labeled with a comment head that is prefixed with an underscore.
+- Sections of CSS should be labeled with a comment head that is prefixed with an underscore.
 
-    *Bad*
-    ```css
-    header {
-        background: tomato;
-    }
-    ```
+*Bad*
+```css
+header {
+    background: tomato;
+}
+```
 
-    *Good*
-    ```css
-    /*===== _HEADER ======*/
-    /*====================*/
+*Good*
+```css
+/*===== _HEADER ======*/
+/*====================*/
 
-    header {
-        background: tomato;
-    }
-    ```
+header {
+    background: tomato;
+}
+```
 
-- **Use shorthand when available**
-    - Don't know what properties have available shorthand? [Dustian Diaz has a great article about them.](http://www.dustindiaz.com/css-shorthand/)
+#### <a name=''>Use shorthand when available</a>
+- Don't know what properties have available shorthand? [Dustian Diaz has a great article about them.](http://www.dustindiaz.com/css-shorthand/)
 
-    *Bad*
-    ```css
-    div {
-        margin-bottom: 2em;
-        margin-left: auto;
-        margin-right: auto;
-        margin-top: 1em;
-    }
-    ```
+*Bad*
+```css
+div {
+    margin-bottom: 2em;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 1em;
+}
+```
 
-    *Good*
-    ```css
-    div {
-        margin: 1em auto 2em;
-    }
-    ```
+*Good*
+```css
+div {
+    margin: 1em auto 2em;
+}
+```
 
 - **Specify font fallbacks**
-    
-    *Bad*
-    ```css
-    p {
-        font-family: 'Lato';
-    }
-    ```
 
-    *Good*
-    ```css
-    p {
-        font-family: 'Lato', 'Helvetica', 'Arial', sans-serif;
-    }
-    ```
+*Bad*
+```css
+p {
+    font-family: 'Lato';
+}
+```
 
-- **Positioning**
-    - Use absolute and relative position sparingly.
+*Good*
+```css
+p {
+    font-family: 'Lato', 'Helvetica', 'Arial', sans-serif;
+}
+```
 
-    *Bad*
-    ```css
-    div {
-        position: relative;
-        top: 1em;
-    }
-    ```
-    *Good*
-    ```css
-    div {
-        margin-top: 1em;    
-    }
-    ```
+#### <a name=''>Positioning</a>
+- Use absolute and relative position sparingly.
+
+*Bad*
+```css
+div {
+    position: relative;
+    top: 1em;
+}
+```
+*Good*
+```css
+div {
+    margin-top: 1em;    
+}
+```
  
- - **SASS** - Use the SCSS format.
- - **SASS** - Use a blank line above selector that has styles. Use a blank line after a selector.
+#### <a name=''>SASS</a>
+
+#### <a name=''>SCSS Format</a>
+- Use the SCSS format.
+*Bad*
+```
+filename.sass
+```
+
+*Good*
+```
+filename.scss
+```
+
+#### <a name='formatting-scss'>Formatting</a>
+- Use a blank line above selector that has styles. Use a blank line after a selector.
 
  ```css
  .news {
