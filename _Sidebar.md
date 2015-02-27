@@ -31,7 +31,7 @@
 * [Specify font fallbacks](#Specify font fallbacks)
 * [Positioning](#positioning)
 
-### [SASS](#sass-heading)
+### [SASS](#sass-style)
 
 * [Use SCSS Format](#use-scss-format)
 * [Partials](#partials)
