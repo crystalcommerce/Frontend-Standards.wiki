@@ -1,10 +1,12 @@
-### Coding Standards & Guidelines
+## <a name ='overview'>Overview</a>
 
-These standards and guidelines are mainly for CrystalCommerce front-end client projects and frameworks.
+These are the standards used for front-end development projects as well as design projects that require coding.
+
+- Projects should have an [editorconfig](editorconfig.org) file that will define the spacing size to use. Editorconfig has many [plugins](http://editorconfig.org/#download) available for different code editors including sublime text.
 
 ## <a name='general'>General</a>
 
-**Spaces not Tabs**
+#### <a name='spacing'>Spaces not Tabs</a>
 
 - Use spaces when coding and not tab characters. Use 4 spaces for a tab.
 
