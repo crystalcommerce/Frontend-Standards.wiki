@@ -31,20 +31,32 @@
 * [Specify font fallbacks](#Specify font fallbacks)
 * [Positioning](#positioning)
 
-### [SASS](#sass)
+### [SASS](#sass-heading)
 
-### [Javascript](#arrays)
+* [Use SCSS Format](#use-scss-format)
+* [Partials](#partials)
 
-*
+### [Javascript](#javascript)
+
+* [Semi-colons](#semi-colons)
+* [Use single quotes for strings](#singlequotes)
+* [Use braces for multi-line blocks](#braces)
+* [Variable Names](#variable-names)
+* [Use evaluation shortcuts](#eval-shortcuts)
+* [Object & Array Creation](#objects-arrays)
+* [Cache jQuery lookups](#cache-jquery)
+* [Scope jQuery Lookups](#scope-jquery)
+* [More JS Standards](https://github.com/crystalcommerce/FrontendStandards/blob/master/JAVASCRIPT.md)
 
 ### [Performance](#perf)
 
-*
+* [Images](#images-perf)
+* [Google Fonts](#google-fonts)
+* [Config.yml](#config)
 
 ### [SEO & Data](#seo)
 
-*
+* [Schema Data](#schema-data)
+* [Use text instead of Images](#text-noimages)
 
 ### [More Resources](#moreresources)
-
-*
