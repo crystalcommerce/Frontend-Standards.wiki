@@ -593,7 +593,6 @@ div {
 
 #### <a name=''>Use SCSS Format</a>
 - Use the SCSS format. `.scss`
-
 *Bad*
 ```sass
 // filename.sass
