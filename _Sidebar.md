@@ -28,7 +28,7 @@
 * [Selectors](#selectors)
 * [Organization](#organization)
 * [Use shorthand when available](#use-shorthand-when-available)
-* [Specify font fallbacks](#Specify font fallbacks)
+* [Specify font fallbacks](#specify-font-fallbacks)
 * [Positioning](#positioning)
 
 ### [SASS](#sass-style)
