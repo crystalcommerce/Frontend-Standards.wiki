@@ -813,7 +813,6 @@ $('#header').find('.active').on('click', function(){
 ## <a name='perf'>Performance</a>
 
 #### <a name='pageload'>Page Load & Requests</a>
-- *This will be filled in with recommended stats in the future*
 - Sites should load in less than 5 seconds
 - Sites should not have more than 103 requests
 - Sites should aim to have a page size of  2 mbs
