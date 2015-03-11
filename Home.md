@@ -814,9 +814,11 @@ $('#header').find('.active').on('click', function(){
 
 #### <a name='pageload'>Page Load & Requests</a>
 - *This will be filled in with recommended stats in the future*
-- Sites should load in less than X seconds
-- Sites should not have more than X requests
-- Sites should not have a page size larger than X mbs
+- Sites should load in less than 5 seconds
+- Sites should not have more than 103 requests
+- Sites should aim to have a page size of  2 mbs
+  - This is a soft cap that should be aimed for.
+  - Clients can effect this with product images and banner manager. 
 
 #### <a name=''>Hidden Content</a>
 - Hidden content such as tabs, carousels and sliders that hide and show content based on user interaction should be limited on how much content is hidden.
