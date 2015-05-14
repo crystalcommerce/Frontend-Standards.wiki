@@ -149,11 +149,13 @@ nav li {
 }
 ```
 
+
 #### <a name=''>Comments</a>
-    - Limit the use of rendered comments for production (js & css comments get removed/ minified)
-    - Don't use "end div" comments. Use the inspector and dev tools to debug html/ css
-    - Comments should be implemented with liquid syntax
-    - Use liquid comments instead of HTML comments when possible
+
+- Limit the use of rendered comments for production (js & css comments get removed/ minified)
+- Don't use "end div" comments. Use the inspector and dev tools to debug html/ css
+- Comments should be implemented with liquid syntax
+- Use liquid comments instead of HTML comments when possible
 
     *Good*
     ```html
