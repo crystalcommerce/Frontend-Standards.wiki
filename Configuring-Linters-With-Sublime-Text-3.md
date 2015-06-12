@@ -33,4 +33,4 @@ Now that we have out files linting, we need to configure the plugins so only wha
 4. Go into the gems folder and find the folder named after your scss_lint version
     - example: `scss_lint-0.38.0`
 5. Open up `config/default.yml`
-6. Copy/paste the following into that file: [x](https://gist.githubusercontent.com/atanderson/bae225c6b9373ad02272/raw/bcdff8d44e20f3fa606f541ca295ad6823f96506/gistfile1.txt)
+6. Copy/paste the following into that file: [x](https://github.com/crystalcommerce/Jello/blob/master/utils/scss-lint.yml)
