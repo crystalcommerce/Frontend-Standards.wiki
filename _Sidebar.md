@@ -63,4 +63,5 @@
 * [Schema Data](#schema-data)
 * [Use text instead of Images](#text-noimages)
 
+### [Configuring Linters with Sublime Text](https://github.com/crystalcommerce/Frontend-Standards/wiki/Configuring-Linters-With-Sublime-Text-3)
 ### [More Resources](#moreresources)
